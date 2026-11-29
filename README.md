@@ -3,8 +3,8 @@
 ## Estrutura do repositório
 ```
 ├── dados/
-│   └── imoveis_aluguel.csv   # base original, sem alterações
-├── analise_alugueis.ipynb    # notebook executado e comentado
+│   └── imoveis_aluguel.csv  
+├── analise_alugueis.ipynb   
 └── README.md
 ```
 
