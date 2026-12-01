@@ -1,5 +1,5 @@
 # Desafio 2 – Análise exploratória de aluguéis em São Luís
-
+Equipe: Rian C. Silva
 ## Estrutura do repositório
 ```
 ├── dados/
